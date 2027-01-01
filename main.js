@@ -3,9 +3,7 @@
   if (!stage) return;
   const details = document.querySelector('.details');
   const items = [...document.querySelectorAll('.menu a')];
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const params = new URLSearchParams(location.search);
-  const motionPreview = params.get('motion') === 'on';
+  const skipMotion = new URLSearchParams(location.search).get('motion') === 'off';
   let current = 1;
 
   const wrap = value => ((value % items.length) + items.length) % items.length;
@@ -84,7 +82,6 @@
     const fromEmphasis = emphasis;
     const fromSizes = sizes;
     destination = value;
-    const skipMotion = reduced.matches && !motionPreview;
     const travelTime = fast ? Math.max(1, flickDuration - elapsed) : glideDuration;
     const duration = skipMotion || scrolling || stage.hidden ? 0 : travelTime;
 
