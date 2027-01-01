@@ -26,7 +26,7 @@ Deployment: push to the `main` branch. GitHub Pages deploys the static files dir
 - `projects/*.html` - Project case studies (Strongbox, Brazil tax reform). Each page defines its own translations in `window.GT_I18N` before loading `/lang.js`, and uses root-relative paths (`/styles.css`)
 - `styles.css` - Light academic design system, system font stack, responsive layout
 - `lang.js` - EN/PT-BR translations and language toggle for the home page; merges a page's `window.GT_I18N` and translates `data-i18n-alt` image alt text
-- `main.js` - Minimal stub (no theme system)
+- `main.js` - Menu navigation, focus animation and hash routing
 - `images/` - Static assets: `headshot.png`, and case-study screenshots in `images/projects/<slug>/`
 - `CNAME` - Custom domain configuration
 

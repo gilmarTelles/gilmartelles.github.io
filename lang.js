@@ -7,6 +7,12 @@
   const STORAGE_KEY = 'gt-lang';
 
   const translations = {
+    'links.linkedin': { en: 'linkedin', pt: 'linkedin' },
+    'menu.home': { en: 'home', pt: 'início' },
+    'menu.portfolio': { en: 'portfolio', pt: 'portfólio' },
+    'menu.blog': { en: 'blog', pt: 'blog' },
+    'blog.empty': { en: 'No posts yet.', pt: 'Ainda não há publicações.' },
+    'menu.back': { en: '← Menu', pt: '← Menu' },
     'skip': { en: 'Skip to content', pt: 'Pular para o conteúdo' },
     'links.email': { en: 'email', pt: 'email' },
 

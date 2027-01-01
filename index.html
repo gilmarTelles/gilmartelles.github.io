@@ -3,20 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-16 -16 32 32%27%3E%3Cpath d=%27M0 -16V16 M-16 0H16 M-11 -11L11 11 M-11 11L11 -11%27 stroke=%27%23243bfa%27 stroke-width=%275%27/%3E%3C/svg%3E">
   <title>Gilmar Telles</title>
   <meta name="description" content="Gilmar Telles is a data analyst and data engineer building LLM-powered tools, process intelligence, and BI products.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f2f3f4">
   <meta property="og:title" content="Gilmar Telles">
   <meta property="og:description" content="Data analyst and data engineer building practical AI systems, process intelligence, and BI products.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gilmartelles.com">
   <meta property="og:image" content="https://gilmartelles.com/images/headshot.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=23">
 </head>
 <body class="i18n-loading">
   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
 
+  <header class="mast">
+    <a class="identity" href="#main">Gilmar Telles</a>
+    <div class="languages">
+      <button class="lang-link active" type="button" data-lang-btn="en">en</button>
+      <span aria-hidden="true">/</span>
+      <button class="lang-link" type="button" data-lang-btn="pt">pt</button>
+    </div>
+  </header>
+
   <main id="main">
+    <div class="stage">
+      <nav class="menu">
+        <a href="#home" data-i18n="menu.home">home</a>
+        <a href="#portfolio" class="selected" data-i18n="menu.portfolio">portfolio</a>
+        <a href="#blog" data-i18n="menu.blog">blog</a>
+        <a href="#contact" data-i18n="contact.heading">contact</a>
+        <a href="https://linkedin.com/in/gilmartelles" target="_blank" rel="noopener noreferrer" data-i18n="links.linkedin">linkedin</a>
+      </nav>
+      <!-- Pino Tovaglia, Cinturato, Pirelli magazine 6/1967. Fondazione Pirelli, OA0001-0000000259. -->
+      <svg class="pattern" viewBox="14 62 300 423" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+        <image href="images/cinturato-1967.svg" width="1056" height="548"/>
+      </svg>
+    </div>
+
+    <div class="details" hidden>
+      <a class="back" href="#main" data-i18n="menu.back">← Menu</a>
+      <div id="home">
     <header class="profile-header">
       <img src="images/headshot.png" alt="Gilmar Telles" class="profile-photo" fetchpriority="high" decoding="async">
       <div class="profile-copy">
@@ -26,8 +53,6 @@
           <a href="mailto:tellesgilmar@gmail.com" data-i18n="links.email">email</a>
           <a href="https://github.com/gilmarTelles" target="_blank" rel="noopener noreferrer">github</a>
           <a href="https://linkedin.com/in/gilmartelles" target="_blank" rel="noopener noreferrer">linkedin</a>
-          <button class="lang-link active" type="button" data-lang-btn="en">en</button>
-          <button class="lang-link" type="button" data-lang-btn="pt">pt</button>
         </div>
       </div>
     </header>
@@ -95,22 +120,6 @@
       </div>
     </section>
 
-    <section class="content-section" aria-labelledby="work-heading">
-      <h2 id="work-heading" data-i18n="work.heading">projects</h2>
-      <ol class="project-list">
-        <li>
-          <strong data-i18n="work.1.title">Strongbox</strong>
-          <p data-i18n="work.1.body">An audit platform that checks SAP journal entries against accounting controls and proves the records it checked were never altered.</p>
-          <a class="project-link" href="/projects/strongbox.html" data-i18n="work.more">Read the case study →</a>
-        </li>
-        <li>
-          <strong data-i18n="work.2.title">Brazil tax reform</strong>
-          <p data-i18n="work.2.body">A prototype that shows a CFO what Brazil's 2026–2033 tax reform will cost in cash, credits and prices, using the ledger data the company already has.</p>
-          <a class="project-link" href="/projects/brazil-tax-reform.html" data-i18n="work.more">Read the case study →</a>
-        </li>
-      </ol>
-    </section>
-
     <section class="band" aria-labelledby="notes-heading">
       <div class="content-wrap">
         <h2 id="notes-heading" data-i18n="notes.heading">what I work on</h2>
@@ -153,6 +162,32 @@
       </div>
     </section>
 
+      </div>
+      <div id="portfolio">
+    <section class="content-section" aria-labelledby="work-heading">
+      <h2 id="work-heading" data-i18n="work.heading">projects</h2>
+      <ol class="project-list">
+        <li>
+          <strong data-i18n="work.1.title">Strongbox</strong>
+          <p data-i18n="work.1.body">An audit platform that checks SAP journal entries against accounting controls and proves the records it checked were never altered.</p>
+          <a class="project-link" href="/projects/strongbox.html" data-i18n="work.more">Read the case study →</a>
+        </li>
+        <li>
+          <strong data-i18n="work.2.title">Brazil tax reform</strong>
+          <p data-i18n="work.2.body">A prototype that shows a CFO what Brazil's 2026–2033 tax reform will cost in cash, credits and prices, using the ledger data the company already has.</p>
+          <a class="project-link" href="/projects/brazil-tax-reform.html" data-i18n="work.more">Read the case study →</a>
+        </li>
+      </ol>
+    </section>
+
+      </div>
+      <div id="blog">
+        <section class="content-section" aria-labelledby="blog-heading">
+          <h2 id="blog-heading" data-i18n="menu.blog">blog</h2>
+          <p data-i18n="blog.empty">No posts yet.</p>
+        </section>
+      </div>
+      <div id="contact">
     <section class="band" aria-labelledby="contact-heading">
       <div class="content-wrap">
         <h2 id="contact-heading" data-i18n="contact.heading">contact</h2>
@@ -164,13 +199,15 @@
         </p>
       </div>
     </section>
+      </div>
+    </div>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" hidden>
     <span data-i18n="footer.copy">© 2026 Gilmar Telles</span>
   </footer>
 
-  <script src="lang.js"></script>
-  <script src="main.js"></script>
+  <script src="lang.js?v=2"></script>
+  <script src="main.js?v=26"></script>
 </body>
 </html>
