@@ -730,7 +730,7 @@ body:has(.stage:not([hidden])) .languages {
 @media screen and (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --bg: #151617;
+    --bg: #343231;
     --band: #202123;
     --text: #f2f3f4;
     --quiet: #999a99;
