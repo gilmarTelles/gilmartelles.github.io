@@ -7,6 +7,8 @@
   --band: #f4f4f4;
   --text: #151515;
   --muted: #666666;
+  --secondary: #444;
+  --caption: #555;
   --faint: #dddddd;
   --link: #243bfa;
   --visited: var(--link);
@@ -101,7 +103,7 @@ button {
 .tagline {
   margin: 0 0 14px;
   max-width: 590px;
-  color: #444;
+  color: var(--secondary);
   font-size: 20px;
   line-height: 1.4;
 }
@@ -197,7 +199,7 @@ p {
   width: 11px;
   height: 11px;
   border-radius: 999px;
-  background: #ffffff;
+  background: var(--bg);
   border: 2px solid #bdbdbd;
   margin-left: 28px;
   margin-top: 5px;
@@ -205,12 +207,12 @@ p {
 }
 
 .entry p {
-  color: #444;
+  color: var(--secondary);
   margin-bottom: 0;
 }
 
 .entry-list {
-  color: #444;
+  color: var(--secondary);
   margin: 0;
   padding-left: 18px;
 }
@@ -251,7 +253,7 @@ p {
 }
 
 .project-list p {
-  color: #444;
+  color: var(--secondary);
   margin: 0;
   font-size: 15px;
   line-height: 1.5;
@@ -285,7 +287,7 @@ p {
 
 .focus-list dd {
   margin: 0;
-  color: #555;
+  color: var(--caption);
   font-size: 15px;
   line-height: 1.5;
 }
@@ -329,7 +331,7 @@ p {
 }
 
 :focus-visible {
-  outline: 2px solid #000;
+  outline: 2px solid var(--text);
   outline-offset: 3px;
 }
 
@@ -371,7 +373,7 @@ p {
 
 .article .lede {
   margin: 0 0 26px;
-  color: #444;
+  color: var(--secondary);
   font-size: 20px;
   line-height: 1.45;
 }
@@ -481,7 +483,7 @@ p {
   padding: 14px 16px;
   border-left: 3px solid #bdbdbd;
   background: var(--band);
-  color: #444;
+  color: var(--secondary);
 }
 
 .article-nav {
@@ -664,6 +666,16 @@ body:has(.stage:not([hidden])) .languages {
     height: 124%;
   }
 }
+.pattern-mobile { display: none; }
+@media (max-width: 600px) {
+  .pattern { display: none; }
+  .pattern-mobile {
+    display: block;
+    top: 0;
+    height: 100%;
+    width: 30%;
+  }
+}
 @media (max-width: 480px) {
   :root { --menu-left: 6%; --row: min(11vw, 10dvh); }
 }
@@ -713,4 +725,23 @@ body:has(.stage:not([hidden])) .languages {
 }
 @media (max-height: 480px) {
   :root { --inset: 2vh; }
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #151617;
+    --band: #202123;
+    --text: #f2f3f4;
+    --quiet: #999a99;
+    --muted: #aaa;
+    --secondary: #d3d4d5;
+    --caption: #bfc0c1;
+    --faint: #414244;
+    --link: #879aff;
+    --green: #84d399;
+  }
+  .pattern { filter: invert(95%); }
+  .note, .terminal { background: var(--band); }
+  .terminal .fail { color: #ff9595; }
 }
