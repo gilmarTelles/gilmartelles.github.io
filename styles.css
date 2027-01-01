@@ -730,9 +730,9 @@ body:has(.stage:not([hidden])) .languages {
 @media screen and (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --bg: #343231;
+    --bg: #121212;
     --band: #202123;
-    --text: #f2f3f4;
+    --text: #e5e5e5;
     --quiet: #999a99;
     --muted: #aaa;
     --secondary: #d3d4d5;
@@ -741,7 +741,7 @@ body:has(.stage:not([hidden])) .languages {
     --link: #879aff;
     --green: #84d399;
   }
-  .pattern { filter: invert(95%); }
+  .pattern { filter: invert(89.804%); }
   .note, .terminal { background: var(--band); }
   .terminal .fail { color: #ff9595; }
 }
